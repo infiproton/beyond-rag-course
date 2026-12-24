@@ -1,0 +1,17 @@
+name: chronicle-course
+
+services:
+  postgres:
+    image: pgvector/pgvector:1.0.0-pg18
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: chronicle
+      POSTGRES_USER: chronicle
+      POSTGRES_PASSWORD: chronicle
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - chronicle_pgdata:/var/lib/postgresql
+  
+volumes:
+  chronicle_pgdata:
