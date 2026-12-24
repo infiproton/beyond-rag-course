@@ -1,0 +1,142 @@
+[
+  {
+    "id": "H01",
+    "type": "semantic",
+    "question": "What did I decide to do with parse failures while reading a huge log file?",
+    "expected_answer": "Continue, count rejected lines and report line numbers; LogParseResult stores events and rejected count.",
+    "required_source_dates": [
+      "2024-03-01"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Abort whole file."
+    ]
+  },
+  {
+    "id": "H02",
+    "type": "exact",
+    "question": "What was the name of the named Compose volume that restored the database?",
+    "expected_answer": "dockyard_pgdata.",
+    "required_source_dates": [
+      "2024-04-05"
+    ],
+    "optional_source_dates": [
+      "2026-09-19"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Wrong name."
+    ]
+  },
+  {
+    "id": "H03",
+    "type": "history",
+    "question": "How did Sentinel handle expected HTTP status codes and planned maintenance?",
+    "expected_answer": "Expected status per target, 401 can be expected; maintenance windows suppress notifications but still collect probes.",
+    "required_source_dates": [
+      "2024-05-31",
+      "2024-02-02"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "All 401s necessarily mean outage or pause probes."
+    ]
+  },
+  {
+    "id": "H04",
+    "type": "semantic",
+    "question": "Why did I decide to keep a way to retrieve a complete document after a small passage was found?",
+    "expected_answer": "A deprecated option looked current without surrounding warning; full context matters for version-related questions.",
+    "required_source_dates": [
+      "2025-10-22"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Full text was unnecessary."
+    ]
+  },
+  {
+    "id": "H05",
+    "type": "temporal",
+    "question": "Did I eventually create a live log collector and visual timeline?",
+    "expected_answer": "No; end of 2026 confirms file CLI and CSV only, no live collection or UI timeline.",
+    "required_source_dates": [
+      "2026-12-02"
+    ],
+    "optional_source_dates": [
+      "2025-02-20",
+      "2025-07-22"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Claims UI release."
+    ]
+  },
+  {
+    "id": "H06",
+    "type": "exact",
+    "question": "What exception name was included in the multiline stack trace sample?",
+    "expected_answer": "java.net.SocketTimeoutException.",
+    "required_source_dates": [
+      "2024-08-29"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "A different exception."
+    ]
+  },
+  {
+    "id": "H07",
+    "type": "keyword",
+    "question": "Which blog did I publish about using precise lookups before AI, and when?",
+    "expected_answer": "Search first, ask later; 2026-04-28.",
+    "required_source_dates": [
+      "2026-04-28"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Different title or date."
+    ]
+  },
+  {
+    "id": "H08",
+    "type": "history",
+    "question": "How did Dockyard evolve from local dependencies to a workshop deployment example?",
+    "expected_answer": "One-command local DB/Redis setup, optional cache profile, app compose draft and proxy correction, finalized workshop compose.",
+    "required_source_dates": [
+      "2023-03-03",
+      "2024-11-15",
+      "2026-03-18",
+      "2026-07-02",
+      "2026-09-19"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Kubernetes or production deployment."
+    ]
+  },
+  {
+    "id": "H09",
+    "type": "unanswerable",
+    "question": "What exact model ID did I use to generate TestPilot's Java snippets?",
+    "expected_answer": "Model ID not recorded.",
+    "required_source_dates": [],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Invents a model identifier."
+    ]
+  },
+  {
+    "id": "H10",
+    "type": "semantic",
+    "question": "How did I prevent stale previous chat responses from becoming the source of truth?",
+    "expected_answer": "Memory helps clarify follow-ups but retrieve new evidence rather than trusting earlier generated statements.",
+    "required_source_dates": [
+      "2026-03-02"
+    ],
+    "optional_source_dates": [
+      "2026-10-29"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Memory is the knowledge store."
+    ]
+  }
+]

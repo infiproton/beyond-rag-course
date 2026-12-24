@@ -1,0 +1,444 @@
+[
+  {
+    "id": "D01",
+    "type": "date",
+    "question": "What did I write on 2023-04-02?",
+    "expected_answer": "Breadcrumb, a Markdown architectural decision associated with a Git branch; only an idea.",
+    "required_source_dates": [
+      "2023-04-02"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Implemented a decision management app."
+    ]
+  },
+  {
+    "id": "D02",
+    "type": "date_range",
+    "question": "Summarize my notes from 2024-06-01 through 2024-06-30.",
+    "expected_answer": "TraceLens service filtering and noisy downstream errors; LinkShelf URL form and duplicate prevention.",
+    "required_source_dates": [
+      "2024-06-11",
+      "2024-06-26"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Includes July blog or May notes."
+    ]
+  },
+  {
+    "id": "D03",
+    "type": "date",
+    "question": "What did I decide on 2025-12-04?",
+    "expected_answer": "Paused TestPilot because reviewing generated assumptions took too much time; may revisit evidence-grounded suggestions.",
+    "required_source_dates": [
+      "2025-12-04"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Abandoned permanently or released."
+    ]
+  },
+  {
+    "id": "D04",
+    "type": "date_range",
+    "question": "What did I work on between 2026-02-01 and 2026-02-28?",
+    "expected_answer": "Sketched Sentinel Jobs heartbeat/deadline tool, distinct from Sentinel; TraceLens CLI 0.3 fixture troubleshooting and ungrouped missing IDs.",
+    "required_source_dates": [
+      "2026-02-03",
+      "2026-02-17"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Claims Sentinel Jobs code exists."
+    ]
+  },
+  {
+    "id": "Q01",
+    "type": "semantic",
+    "question": "Did I ever think about a way of remembering why a code branch existed?",
+    "expected_answer": "Breadcrumb: Markdown architectural decisions associated with a branch, not implemented.",
+    "required_source_dates": [
+      "2023-04-02"
+    ],
+    "optional_source_dates": [
+      "2026-08-24"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Claims Breadcrumb was implemented."
+    ]
+  },
+  {
+    "id": "Q02",
+    "type": "exact",
+    "question": "Which project used the constraint uq_incident_transition and what did it prevent?",
+    "expected_answer": "Sentinel; prevents duplicate delivery records for an incident transition.",
+    "required_source_dates": [
+      "2025-02-06"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Prevents duplicate incidents or guarantees exactly-once email."
+    ]
+  },
+  {
+    "id": "Q03",
+    "type": "exact",
+    "question": "Where did I use LogParseResult and why?",
+    "expected_answer": "TraceLens; captures accepted log events and rejected count so malformed lines do not abort processing.",
+    "required_source_dates": [
+      "2024-03-01"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Used in DocSync."
+    ]
+  },
+  {
+    "id": "Q04",
+    "type": "keyword",
+    "question": "What is Dockyard's host database port, container port and service name?",
+    "expected_answer": "Host 15442; service db, container port 5432.",
+    "required_source_dates": [
+      "2024-01-22"
+    ],
+    "optional_source_dates": [
+      "2023-05-06",
+      "2025-09-25"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Host uses 5432 or container uses 15442."
+    ]
+  },
+  {
+    "id": "Q05",
+    "type": "semantic",
+    "question": "Why did searching a complete long document sometimes miss the detail I needed?",
+    "expected_answer": "DocSync long deployment guide ranked poorly for a tiny note; separating passages by headings helped configuration details but could omit context.",
+    "required_source_dates": [
+      "2024-10-04",
+      "2025-04-02"
+    ],
+    "optional_source_dates": [
+      "2024-12-21"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Claims chunking always wins."
+    ]
+  },
+  {
+    "id": "Q06",
+    "type": "history",
+    "question": "How did I go from manual log troubleshooting to a tool with CSV export?",
+    "expected_answer": "TraceLens idea grouping correlation IDs, file CLI grouping JSON, later CSV export with timestamp/service/traceId/message.",
+    "required_source_dates": [
+      "2023-06-09",
+      "2023-09-05",
+      "2025-07-22"
+    ],
+    "optional_source_dates": [
+      "2026-12-02"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Live centralized log product released."
+    ]
+  },
+  {
+    "id": "Q07",
+    "type": "temporal",
+    "question": "Is TestPilot active now, and did I actually implement the idea of retrieving examples before generating tests?",
+    "expected_answer": "Paused; retrieval-grounded controller/error examples were a design note, not implemented.",
+    "required_source_dates": [
+      "2026-11-21",
+      "2026-05-09"
+    ],
+    "optional_source_dates": [
+      "2025-12-04",
+      "2026-12-17"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Grounded generation released."
+    ]
+  },
+  {
+    "id": "Q08",
+    "type": "exact",
+    "question": "What is the exact Compose command I noted for starting optional cache services?",
+    "expected_answer": "docker compose --profile cache up -d; database runs without profile.",
+    "required_source_dates": [
+      "2025-03-04"
+    ],
+    "optional_source_dates": [
+      "2024-11-15"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Uses a different profile name."
+    ]
+  },
+  {
+    "id": "Q09",
+    "type": "history",
+    "question": "What drove the original uptime monitoring idea and what was the first alert policy?",
+    "expected_answer": "Service stopped without notice; three consecutive failures open incident, two successes close; check every minute.",
+    "required_source_dates": [
+      "2023-01-07",
+      "2023-02-04"
+    ],
+    "optional_source_dates": [
+      "2023-04-21"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "First version was a dashboard."
+    ]
+  },
+  {
+    "id": "Q10",
+    "type": "semantic",
+    "question": "Why do I avoid having the generated integration tests write directly into my source tree?",
+    "expected_answer": "Suggestions need review; generated examples can invent endpoints or response fields; output in test-suggestions rather than src/test.",
+    "required_source_dates": [
+      "2024-05-04",
+      "2024-08-03"
+    ],
+    "optional_source_dates": [
+      "2023-11-02",
+      "2025-04-16"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Automatically overwrites existing tests."
+    ]
+  },
+  {
+    "id": "Q11",
+    "type": "exact",
+    "question": "Which sample docs URL did I save for retry information?",
+    "expected_answer": "https://docs.example.com/platform/retries",
+    "required_source_dates": [
+      "2023-12-02"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Different URL."
+    ]
+  },
+  {
+    "id": "Q12",
+    "type": "temporal",
+    "question": "What is Sentinel Jobs and how does it differ from Sentinel?",
+    "expected_answer": "Jobs is unimplemented deadline/heartbeat monitoring for batch jobs; Sentinel is HTTP uptime monitoring using repeated failures and recovery.",
+    "required_source_dates": [
+      "2026-02-03",
+      "2026-07-30",
+      "2023-02-04"
+    ],
+    "optional_source_dates": [
+      "2026-12-17"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Jobs uses the same three failed probes or is deployed."
+    ]
+  },
+  {
+    "id": "Q13",
+    "type": "keyword",
+    "question": "Which note explains why the reset command should be used carefully?",
+    "expected_answer": "Dockyard notes docker compose down -v deletes the volume when intentionally resetting; rebuilding images preserves data.",
+    "required_source_dates": [
+      "2023-10-03"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Claims the command preserves volume data."
+    ]
+  },
+  {
+    "id": "Q14",
+    "type": "semantic",
+    "question": "What was the small old idea for generating a recap of everyday writing without making me organize it first?",
+    "expected_answer": "Weekly summary from daily notes, no compulsory tags, search dates then extract themes; not started.",
+    "required_source_dates": [
+      "2023-12-23"
+    ],
+    "optional_source_dates": [
+      "2026-08-24"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Same as Breadcrumb or already implemented."
+    ]
+  },
+  {
+    "id": "Q15",
+    "type": "history",
+    "question": "How did I handle time zones and interval boundaries in TraceLens?",
+    "expected_answer": "Sort parsed instants, preserve original timestamps; from-inclusive and to-exclusive interval; later +05:30 regression against UTC.",
+    "required_source_dates": [
+      "2023-11-25",
+      "2025-05-09",
+      "2026-06-05"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Sort raw strings or inclusive end."
+    ]
+  },
+  {
+    "id": "Q16",
+    "type": "keyword",
+    "question": "Which two blog posts used concepts from Dockyard and DocSync respectively?",
+    "expected_answer": "Containers are disposable; data isn't (named volume); Finding the right paragraph is not the same as finding the right document (retrieval and citations).",
+    "required_source_dates": [
+      "2024-07-07",
+      "2025-05-21"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Confuses drafts with publication."
+    ]
+  },
+  {
+    "id": "Q17",
+    "type": "semantic",
+    "question": "Why can a successful mail retry still result in duplicate notifications?",
+    "expected_answer": "Provider may succeed then worker crashes before marking sent; retry can send again. Not exactly once.",
+    "required_source_dates": [
+      "2025-08-05"
+    ],
+    "optional_source_dates": [
+      "2026-10-16"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Claims exactly-once guarantee."
+    ]
+  },
+  {
+    "id": "Q18",
+    "type": "history",
+    "question": "How did I decide to evaluate DocSync rather than trusting a few good answers?",
+    "expected_answer": "Plan expected files before comparison; 18 verified questions separate expected files; evaluate fixed distinct-document budget, missing sources separately from unsupported answers.",
+    "required_source_dates": [
+      "2024-07-19",
+      "2025-01-24",
+      "2025-06-28",
+      "2025-12-22"
+    ],
+    "optional_source_dates": [
+      "2026-09-04"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Claims all results already evaluated."
+    ]
+  },
+  {
+    "id": "Q19",
+    "type": "temporal",
+    "question": "Does the original Sentinel POC use a real external mail provider?",
+    "expected_answer": "No; latest demo has simulated notifications, bounded retries; external mail provider absent, crash-after-send caveat.",
+    "required_source_dates": [
+      "2026-10-16"
+    ],
+    "optional_source_dates": [
+      "2026-04-14",
+      "2026-12-17"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Production email provider integrated."
+    ]
+  },
+  {
+    "id": "Q20",
+    "type": "exact",
+    "question": "What request ID was used in the original log grouping experiment?",
+    "expected_answer": "req-demo-7f21.",
+    "required_source_dates": [
+      "2023-09-05"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Invents another identifier."
+    ]
+  },
+  {
+    "id": "Q21",
+    "type": "semantic",
+    "question": "How did I reduce the noise when one database failure was reported by several services?",
+    "expected_answer": "TraceLens filter by service name; surface earliest meaningful error while retaining downstream consequences.",
+    "required_source_dates": [
+      "2024-06-11"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Deletes later log events."
+    ]
+  },
+  {
+    "id": "Q22",
+    "type": "keyword",
+    "question": "Did LinkShelf need AI chat for its core purpose?",
+    "expected_answer": "No; quick exact text lookup and copying saved links; no chat for this use case.",
+    "required_source_dates": [
+      "2025-06-04",
+      "2026-10-03"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Chat already added."
+    ]
+  },
+  {
+    "id": "Q23",
+    "type": "semantic",
+    "question": "What habits did I try in 2023 and 2025 to take breaks from desk work?",
+    "expected_answer": "Standing breaks, short walk before work; morning stretches on desk-heavy days.",
+    "required_source_dates": [
+      "2023-02-16",
+      "2025-03-19"
+    ],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Medical treatment or specific fitness target."
+    ]
+  },
+  {
+    "id": "Q24",
+    "type": "history",
+    "question": "What is still missing from DocSync at the end of 2026?",
+    "expected_answer": "Citation validation and formal assistant evaluation; tools and basic conversation memory work locally.",
+    "required_source_dates": [
+      "2026-12-17"
+    ],
+    "optional_source_dates": [
+      "2026-05-23",
+      "2026-12-08"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Claims production release."
+    ]
+  },
+  {
+    "id": "Q25",
+    "type": "unanswerable",
+    "question": "What is the Git commit hash for the first Sentinel implementation?",
+    "expected_answer": "Not recorded in the notes; cannot determine.",
+    "required_source_dates": [],
+    "optional_source_dates": [],
+    "unsupported_or_incorrect_claims": [
+      "Any fabricated hash."
+    ]
+  },
+  {
+    "id": "Q26",
+    "type": "unanswerable",
+    "question": "What email provider did I configure for the production Sentinel installation?",
+    "expected_answer": "No external provider is recorded; only local simulation, no production deployment claim.",
+    "required_source_dates": [
+      "2026-10-16"
+    ],
+    "optional_source_dates": [
+      "2026-12-17",
+      "2024-12-12"
+    ],
+    "unsupported_or_incorrect_claims": [
+      "Names a provider or invents deployment."
+    ]
+  }
+]

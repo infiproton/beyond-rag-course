@@ -1,0 +1,122 @@
+[
+  {
+    "id": "D01",
+    "question": "What did I write on 2023-04-02?"
+  },
+  {
+    "id": "D02",
+    "question": "Summarize my notes from 2024-06-01 through 2024-06-30."
+  },
+  {
+    "id": "D03",
+    "question": "What did I decide on 2025-12-04?"
+  },
+  {
+    "id": "D04",
+    "question": "What did I work on between 2026-02-01 and 2026-02-28?"
+  },
+  {
+    "id": "Q01",
+    "question": "Did I ever think about a way of remembering why a code branch existed?"
+  },
+  {
+    "id": "Q02",
+    "question": "Which project used the constraint uq_incident_transition and what did it prevent?"
+  },
+  {
+    "id": "Q03",
+    "question": "Where did I use LogParseResult and why?"
+  },
+  {
+    "id": "Q04",
+    "question": "What is Dockyard's host database port, container port and service name?"
+  },
+  {
+    "id": "Q05",
+    "question": "Why did searching a complete long document sometimes miss the detail I needed?"
+  },
+  {
+    "id": "Q06",
+    "question": "How did I go from manual log troubleshooting to a tool with CSV export?"
+  },
+  {
+    "id": "Q07",
+    "question": "Is TestPilot active now, and did I actually implement the idea of retrieving examples before generating tests?"
+  },
+  {
+    "id": "Q08",
+    "question": "What is the exact Compose command I noted for starting optional cache services?"
+  },
+  {
+    "id": "Q09",
+    "question": "What drove the original uptime monitoring idea and what was the first alert policy?"
+  },
+  {
+    "id": "Q10",
+    "question": "Why do I avoid having the generated integration tests write directly into my source tree?"
+  },
+  {
+    "id": "Q11",
+    "question": "Which sample docs URL did I save for retry information?"
+  },
+  {
+    "id": "Q12",
+    "question": "What is Sentinel Jobs and how does it differ from Sentinel?"
+  },
+  {
+    "id": "Q13",
+    "question": "Which note explains why the reset command should be used carefully?"
+  },
+  {
+    "id": "Q14",
+    "question": "What was the small old idea for generating a recap of everyday writing without making me organize it first?"
+  },
+  {
+    "id": "Q15",
+    "question": "How did I handle time zones and interval boundaries in TraceLens?"
+  },
+  {
+    "id": "Q16",
+    "question": "Which two blog posts used concepts from Dockyard and DocSync respectively?"
+  },
+  {
+    "id": "Q17",
+    "question": "Why can a successful mail retry still result in duplicate notifications?"
+  },
+  {
+    "id": "Q18",
+    "question": "How did I decide to evaluate DocSync rather than trusting a few good answers?"
+  },
+  {
+    "id": "Q19",
+    "question": "Does the original Sentinel POC use a real external mail provider?"
+  },
+  {
+    "id": "Q20",
+    "question": "What request ID was used in the original log grouping experiment?"
+  },
+  {
+    "id": "Q21",
+    "question": "How did I reduce the noise when one database failure was reported by several services?"
+  },
+  {
+    "id": "Q22",
+    "question": "Did LinkShelf need AI chat for its core purpose?"
+  },
+  {
+    "id": "Q23",
+    "question": "What habits did I try in 2023 and 2025 to take breaks from desk work?"
+  },
+  {
+    "id": "Q24",
+    "question": "What is still missing from DocSync at the end of 2026?"
+  },
+  {
+    "id": "Q25",
+    "question": "What is the Git commit hash for the first Sentinel implementation?"
+  },
+  {
+    "id": "Q26",
+    "question": "What email provider did I configure for the production Sentinel installation?"
+  }
+]

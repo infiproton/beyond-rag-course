@@ -1,0 +1,42 @@
+[
+  {
+    "id": "H01",
+    "question": "What did I decide to do with parse failures while reading a huge log file?"
+  },
+  {
+    "id": "H02",
+    "question": "What was the name of the named Compose volume that restored the database?"
+  },
+  {
+    "id": "H03",
+    "question": "How did Sentinel handle expected HTTP status codes and planned maintenance?"
+  },
+  {
+    "id": "H04",
+    "question": "Why did I decide to keep a way to retrieve a complete document after a small passage was found?"
+  },
+  {
+    "id": "H05",
+    "question": "Did I eventually create a live log collector and visual timeline?"
+  },
+  {
+    "id": "H06",
+    "question": "What exception name was included in the multiline stack trace sample?"
+  },
+  {
+    "id": "H07",
+    "question": "Which blog did I publish about using precise lookups before AI, and when?"
+  },
+  {
+    "id": "H08",
+    "question": "How did Dockyard evolve from local dependencies to a workshop deployment example?"
+  },
+  {
+    "id": "H09",
+    "question": "What exact model ID did I use to generate TestPilot's Java snippets?"
+  },
+  {
+    "id": "H10",
+    "question": "How did I prevent stale previous chat responses from becoming the source of truth?"
+  }
+]

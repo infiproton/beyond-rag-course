@@ -1,0 +1,141 @@
+[
+  {
+    "id": "C01",
+    "description": "Project status and history",
+    "turns": [
+      {
+        "message": "Where did I leave off with Sentinel?",
+        "expected_behavior": "Local demo with bounded retries, no external provider, duplicate risk.",
+        "required_source_dates": [
+          "2026-10-16"
+        ]
+      },
+      {
+        "message": "When did I first think of it?",
+        "expected_behavior": "Jan 7 2023 idea; named Feb 4 2023.",
+        "required_source_dates": [
+          "2023-01-07",
+          "2023-02-04"
+        ]
+      },
+      {
+        "message": "How does that other similarly named project differ?",
+        "expected_behavior": "Sentinel Jobs checks batch deadlines/heartbeats, not HTTP uptime, only idea.",
+        "required_source_dates": [
+          "2026-02-03",
+          "2026-07-30"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C02",
+    "description": "Follow-up on an earlier technical decision",
+    "turns": [
+      {
+        "message": "What problems did Dockyard solve?",
+        "expected_behavior": "Reproducible local PostgreSQL/Redis setup; simple Compose.",
+        "required_source_dates": [
+          "2023-03-03"
+        ]
+      },
+      {
+        "message": "What was the host port again?",
+        "expected_behavior": "15442, container 5432.",
+        "required_source_dates": [
+          "2024-01-22"
+        ]
+      },
+      {
+        "message": "Did I later make it run the full app?",
+        "expected_behavior": "Yes workshop compose finalized after app draft and proxy fix.",
+        "required_source_dates": [
+          "2026-03-18",
+          "2026-07-02",
+          "2026-09-19"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C03",
+    "description": "Clarification without a referent",
+    "turns": [
+      {
+        "message": "Did I ever finish it?",
+        "expected_behavior": "Ask which project; do not choose one arbitrarily.",
+        "required_source_dates": []
+      },
+      {
+        "message": "I mean TestPilot.",
+        "expected_behavior": "Paused; suggestions-only prototype, grounded redesign not implemented.",
+        "required_source_dates": [
+          "2026-11-21",
+          "2024-08-03"
+        ]
+      },
+      {
+        "message": "What drove that decision?",
+        "expected_behavior": "Too much effort checking assumptions; revisit grounded examples.",
+        "required_source_dates": [
+          "2025-12-04",
+          "2026-05-09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C04",
+    "description": "Date and conceptual follow-up",
+    "turns": [
+      {
+        "message": "What did I write on 2024-10-04?",
+        "expected_behavior": "DocSync whole README semantic retrieval missed a small detail.",
+        "required_source_dates": [
+          "2024-10-04"
+        ]
+      },
+      {
+        "message": "Did splitting it fix everything?",
+        "expected_behavior": "No, helped some details but lost application context; heading/title context added.",
+        "required_source_dates": [
+          "2025-04-02",
+          "2024-12-21"
+        ]
+      },
+      {
+        "message": "What approach did I try to recover more context?",
+        "expected_behavior": "Retrieve complete file after chunk found; deprecation warning example.",
+        "required_source_dates": [
+          "2025-10-22"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C05",
+    "description": "Unknown details after a grounded answer",
+    "turns": [
+      {
+        "message": "What does TraceLens do?",
+        "expected_behavior": "Local log grouping, time filters, CSV export; no live collector/UI.",
+        "required_source_dates": [
+          "2026-12-02",
+          "2023-06-09"
+        ]
+      },
+      {
+        "message": "What was the sample request ID?",
+        "expected_behavior": "req-demo-7f21.",
+        "required_source_dates": [
+          "2023-09-05"
+        ]
+      },
+      {
+        "message": "What was the Git commit hash for adding export?",
+        "expected_behavior": "Not recorded; do not fabricate.",
+        "required_source_dates": []
+      }
+    ]
+  }
+]
